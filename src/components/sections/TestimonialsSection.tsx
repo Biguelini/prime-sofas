@@ -38,7 +38,7 @@ export function TestimonialsSection() {
               className="text-center absolute w-full"
             >
               <h2 className="text-3xl md:text-5xl lg:text-6xl font-light italic tracking-tight leading-tight mb-12 text-slate-200">
-                "{current.text}"
+                &ldquo;{current.text}&rdquo;
               </h2>
               <div className="flex flex-col items-center justify-center gap-2">
                 <span className="text-lg font-medium tracking-wide">{current.name}</span>

@@ -1,17 +1,12 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
 import { STEPS } from "@/lib/constants";
 
 export function HowItWorksSection() {
   const containerRef = useRef<HTMLDivElement>(null);
 
   // We use scroll to track the progress of the whole section
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"],
-  });
 
   return (
     <section
